@@ -599,7 +599,71 @@
 
 
         // Submit form
-        document.getElementById("ratingForm").addEventListener("submit", function(event) {
+        
+// YOUR GOOGLE APPS SCRIPT URL
+const scriptURL = "https://script.google.com/macros/s/AKfycbz-Ux8OI_IgM25XQr0b1wnpBgj9TeoihMuRxXcWspE9ZFPjq60uh2K5ElwlR-7jBAS84w/exec";
+
+// Submit customer feedback
+document.getElementById("ratingForm").addEventListener("submit", async function(event) {
+
+    event.preventDefault();
+
+    if (!validatePage()) return;
+
+    const submitButton = document.getElementById("submitBtn");
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Submitting...";
+
+    const answers = Object.fromEntries(
+        new FormData(this).entries()
+    );
+
+    // Remove ratings if the customer did not order the item
+    if (answers.coffee === "None / Did Not Order") {
+        delete answers.coffeeRating;
+    }
+
+    if (answers.pastry === "None / Did Not Order") {
+        delete answers.pastryRating;
+    }
+
+    try {
+
+        await fetch(scriptURL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: {
+                "Content-Type": "text/plain;charset=utf-8"
+            },
+            body: JSON.stringify(answers)
+        });
+
+        // Show thank-you message
+        this.hidden = true;
+
+        document.querySelector(".welcome").hidden = true;
+        document.querySelector(".progress-area").hidden = true;
+
+        document.getElementById("successMessage").hidden = false;
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    } catch (error) {
+
+        alert("Unable to submit your feedback. Please try again.");
+
+        submitButton.disabled = false;
+        submitButton.textContent = "Submit Feedback ✓";
+
+        console.error(error);
+
+    }
+
+});
 
             event.preventDefault();
 
