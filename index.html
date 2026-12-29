@@ -1,0 +1,681 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop Customer Feedback</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-decoration"></div>
+
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <header class="welcome">
+            <div class="coffee-icon">☕</div>
+            <p class="small-heading">YOUR FEEDBACK MATTERS</p>
+            <h1>Tell Us About Your Coffee Experience</h1>
+            <p class="welcome-text">
+                We would love to hear your thoughts!
+                Your feedback helps us make every visit better.
+            </p>
+        </header>
+
+        <!-- Progress Bar -->
+        <div class="progress-area">
+            <div class="progress-info">
+                <span id="stepText">Page 1 of 5</span>
+                <span id="progressPercent">20%</span>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progress"></div>
+            </div>
+        </div>
+
+        <form id="ratingForm">
+
+            <!-- PAGE 1: COFFEE -->
+            <section class="page active">
+
+                <div class="page-number">01 / 05</div>
+                <h2>Your Favorite Coffee</h2>
+                <p class="question">
+                    Which coffee did you order?
+                </p>
+
+                <div class="choices">
+
+                    <label class="choice">
+                        <input type="radio" name="coffee" value="Americano">
+                        <span>☕ Americano</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="coffee" value="Cafe Latte">
+                        <span>🥛 Cafe Latte</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="coffee" value="Cappuccino">
+                        <span>☕ Cappuccino</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="coffee" value="Mocha">
+                        <span>🍫 Mocha</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="coffee" value="Caramel Macchiato">
+                        <span>🍮 Caramel Macchiato</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="coffee" value="Spanish Latte">
+                        <span>🥤 Spanish Latte</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="coffee" value="Matcha">
+                        <span>🍵 Matcha</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="coffee" value="Chocolate">
+                        <span>🍫 Chocolate</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="coffee" value="Red Velvet">
+                        <span>❤️ Red Velvet</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="coffee" value="Other">
+                        <span>✨ Other</span>
+                    </label>
+
+                    <label class="choice none-choice">
+                        <input type="radio" name="coffee" value="None / Did Not Order">
+                        <span>🚫 None / Did Not Order</span>
+                    </label>
+
+                </div>
+
+                <div class="rating-section">
+                    <p class="question">
+                        How would you rate your coffee?
+                    </p>
+                    <p class="hint">Taste, quality, and presentation</p>
+
+                    <div class="stars">
+                        <input type="radio" id="coffee5" name="coffeeRating" value="5">
+                        <label for="coffee5">★</label>
+
+                        <input type="radio" id="coffee4" name="coffeeRating" value="4">
+                        <label for="coffee4">★</label>
+
+                        <input type="radio" id="coffee3" name="coffeeRating" value="3">
+                        <label for="coffee3">★</label>
+
+                        <input type="radio" id="coffee2" name="coffeeRating" value="2">
+                        <label for="coffee2">★</label>
+
+                        <input type="radio" id="coffee1" name="coffeeRating" value="1">
+                        <label for="coffee1">★</label>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- PAGE 2: PASTRIES -->
+            <section class="page">
+
+                <div class="page-number">02 / 05</div>
+                <h2>Your Favorite Pastry</h2>
+                <p class="question">
+                    Which pastry did you order?
+                </p>
+
+                <div class="choices">
+
+                    <label class="choice">
+                        <input type="radio" name="pastry" value="Croissant">
+                        <span>🥐 Croissant</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="pastry" value="Chocolate Cake">
+                        <span>🍰 Chocolate Cake</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="pastry" value="Cheesecake">
+                        <span>🍰 Cheesecake</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="pastry" value="Cookies">
+                        <span>🍪 Cookies</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="pastry" value="Brownies">
+                        <span>🍫 Brownies</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="pastry" value="Muffin">
+                        <span>🧁 Muffin</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="pastry" value="Donut">
+                        <span>🍩 Donut</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="pastry" value="Cinnamon Roll">
+                        <span>🥮 Cinnamon Roll</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="pastry" value="Banana Bread">
+                        <span>🍞 Banana Bread</span>
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="pastry" value="Other">
+                        <span>✨ Other</span>
+                    </label>
+
+                    <label class="choice none-choice">
+                        <input type="radio" name="pastry" value="None / Did Not Order">
+                        <span>🚫 None / Did Not Order</span>
+                    </label>
+
+                </div>
+
+                <div class="rating-section">
+                    <p class="question">
+                        How would you rate your pastry?
+                    </p>
+                    <p class="hint">Taste, freshness, and quality</p>
+
+                    <div class="stars">
+                        <input type="radio" id="pastry5" name="pastryRating" value="5">
+                        <label for="pastry5">★</label>
+
+                        <input type="radio" id="pastry4" name="pastryRating" value="4">
+                        <label for="pastry4">★</label>
+
+                        <input type="radio" id="pastry3" name="pastryRating" value="3">
+                        <label for="pastry3">★</label>
+
+                        <input type="radio" id="pastry2" name="pastryRating" value="2">
+                        <label for="pastry2">★</label>
+
+                        <input type="radio" id="pastry1" name="pastryRating" value="1">
+                        <label for="pastry1">★</label>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- PAGE 3: AMBIANCE -->
+            <section class="page">
+
+                <div class="page-number">03 / 05</div>
+                <h2>Shop Ambiance</h2>
+
+                <p class="question">
+                    How would you rate our shop's ambiance?
+                </p>
+
+                <p class="hint">
+                    Design, creativity, decorations, cleanliness, and comfort
+                </p>
+
+                <div class="rating-section large-rating">
+
+                    <div class="stars">
+                        <input type="radio" id="ambiance5" name="ambiance" value="5" required>
+                        <label for="ambiance5">★</label>
+
+                        <input type="radio" id="ambiance4" name="ambiance" value="4">
+                        <label for="ambiance4">★</label>
+
+                        <input type="radio" id="ambiance3" name="ambiance" value="3">
+                        <label for="ambiance3">★</label>
+
+                        <input type="radio" id="ambiance2" name="ambiance" value="2">
+                        <label for="ambiance2">★</label>
+
+                        <input type="radio" id="ambiance1" name="ambiance" value="1">
+                        <label for="ambiance1">★</label>
+                    </div>
+
+                    <div class="rating-labels">
+                        <span>Poor</span>
+                        <span>Excellent</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PAGE 4: STAFF -->
+            <section class="page">
+
+                <div class="page-number">04 / 05</div>
+                <h2>Staff & Customer Service</h2>
+
+                <p class="question">
+                    How would you rate our customer service?
+                </p>
+
+                <p class="hint">
+                    Friendliness, politeness, cleanliness, and efficiency
+                </p>
+
+                <div class="rating-section large-rating">
+
+                    <div class="stars">
+                        <input type="radio" id="staff5" name="staff" value="5" required>
+                        <label for="staff5">★</label>
+
+                        <input type="radio" id="staff4" name="staff" value="4">
+                        <label for="staff4">★</label>
+
+                        <input type="radio" id="staff3" name="staff" value="3">
+                        <label for="staff3">★</label>
+
+                        <input type="radio" id="staff2" name="staff" value="2">
+                        <label for="staff2">★</label>
+
+                        <input type="radio" id="staff1" name="staff" value="1">
+                        <label for="staff1">★</label>
+                    </div>
+
+                    <div class="rating-labels">
+                        <span>Poor</span>
+                        <span>Excellent</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PAGE 5: FINAL FEEDBACK -->
+            <section class="page">
+
+                <div class="page-number">05 / 05</div>
+                <h2>Overall Experience</h2>
+
+                <p class="question">
+                    How satisfied are you with your overall experience?
+                </p>
+
+                <div class="rating-section large-rating">
+
+                    <div class="stars">
+                        <input type="radio" id="overall5" name="overall" value="5" required>
+                        <label for="overall5">★</label>
+
+                        <input type="radio" id="overall4" name="overall" value="4">
+                        <label for="overall4">★</label>
+
+                        <input type="radio" id="overall3" name="overall" value="3">
+                        <label for="overall3">★</label>
+
+                        <input type="radio" id="overall2" name="overall" value="2">
+                        <label for="overall2">★</label>
+
+                        <input type="radio" id="overall1" name="overall" value="1">
+                        <label for="overall1">★</label>
+                    </div>
+
+                    <div class="rating-labels">
+                        <span>Not Satisfied</span>
+                        <span>Very Satisfied</span>
+                    </div>
+
+                </div>
+
+
+                <div class="recommend-section">
+                    <p class="question">
+                        Would you recommend us to others?
+                    </p>
+
+                    <div class="recommend-options">
+
+                        <label class="choice">
+                            <input type="radio" name="recommend" value="Yes" required>
+                            <span>Yes!</span>
+                        </label>
+
+                        <label class="choice">
+                            <input type="radio" name="recommend" value="Maybe">
+                            <span>Maybe</span>
+                        </label>
+
+                        <label class="choice">
+                            <input type="radio" name="recommend" value="No">
+                            <span>No</span>
+                        </label>
+
+                    </div>
+                </div>
+
+
+                <div class="comment-section">
+                    <label for="comments" class="question">
+                        Any suggestions? <span>(Optional)</span>
+                    </label>
+
+                    <textarea
+                        id="comments"
+                        name="comments"
+                        rows="4"
+                        placeholder="Share your thoughts with us..."
+                    ></textarea>
+                </div>
+
+            </section>
+
+
+            <!-- Navigation Buttons -->
+            <div class="navigation">
+
+                <button type="button" id="prevBtn" class="previous-btn" hidden>
+                    ← Previous
+                </button>
+
+                <button type="button" id="nextBtn" class="next-btn">
+                    Next →
+                </button>
+
+                <button type="submit" id="submitBtn" class="submit-btn" hidden>
+                    Submit Feedback ✓
+                </button>
+
+            </div>
+
+        </form>
+
+
+        <!-- Success Message -->
+        <div id="successMessage" hidden>
+
+            <div class="success-icon">☕</div>
+
+            <h2>Thank You!</h2>
+
+            <p>
+                Thank you for taking the time to share your experience.
+                Your feedback means a lot to us!
+            </p>
+
+            <p class="success-footer">
+                Have a wonderful day. See you again!
+            </p>
+
+        </div>
+
+
+        <footer>
+            <p>Made with ☕ and care.</p>
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        const pages = document.querySelectorAll(".page");
+
+        const nextBtn = document.getElementById("nextBtn");
+        const prevBtn = document.getElementById("prevBtn");
+        const submitBtn = document.getElementById("submitBtn");
+
+        const progress = document.getElementById("progress");
+
+        let currentPage = 0;
+
+
+        // Show selected page
+        function showPage(index) {
+
+            pages.forEach((page, i) => {
+                page.classList.toggle("active", i === index);
+            });
+
+            currentPage = index;
+
+            const percent = ((index + 1) / pages.length) * 100;
+
+            progress.style.width = percent + "%";
+
+            document.getElementById("stepText").textContent =
+                `Page ${index + 1} of 5`;
+
+            document.getElementById("progressPercent").textContent =
+                Math.round(percent) + "%";
+
+            prevBtn.hidden = index === 0;
+            nextBtn.hidden = index === 4;
+            submitBtn.hidden = index !== 4;
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        }
+
+
+        // Validate answers before moving forward
+        function validatePage() {
+
+            const page = pages[currentPage];
+
+            // Coffee page
+            if (currentPage === 0) {
+
+                const coffee = page.querySelector(
+                    'input[name="coffee"]:checked'
+                );
+
+                if (!coffee) {
+                    alert("Please select a coffee option.");
+                    return false;
+                }
+
+                if (coffee.value !== "None / Did Not Order") {
+
+                    const rating = page.querySelector(
+                        'input[name="coffeeRating"]:checked'
+                    );
+
+                    if (!rating) {
+                        alert("Please rate your coffee.");
+                        return false;
+                    }
+
+                }
+
+            }
+
+
+            // Pastry page
+            if (currentPage === 1) {
+
+                const pastry = page.querySelector(
+                    'input[name="pastry"]:checked'
+                );
+
+                if (!pastry) {
+                    alert("Please select a pastry option.");
+                    return false;
+                }
+
+                if (pastry.value !== "None / Did Not Order") {
+
+                    const rating = page.querySelector(
+                        'input[name="pastryRating"]:checked'
+                    );
+
+                    if (!rating) {
+                        alert("Please rate your pastry.");
+                        return false;
+                    }
+
+                }
+
+            }
+
+
+            // Other pages
+            if (currentPage >= 2) {
+
+                const requiredGroups = [
+                    "ambiance",
+                    "staff",
+                    "overall",
+                    "recommend"
+                ];
+
+                const groupName = requiredGroups[currentPage - 2];
+
+                const selected = page.querySelector(
+                    `input[name="${groupName}"]:checked`
+                );
+
+                if (!selected) {
+                    alert("Please complete your rating before continuing.");
+                    return false;
+                }
+
+            }
+
+            return true;
+
+        }
+
+
+        // Next button
+        nextBtn.addEventListener("click", () => {
+
+            if (validatePage()) {
+                showPage(currentPage + 1);
+            }
+
+        });
+
+
+        // Previous button
+        prevBtn.addEventListener("click", () => {
+
+            showPage(currentPage - 1);
+
+        });
+
+
+        // Submit form
+        document.getElementById("ratingForm").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            if (!validatePage()) return;
+
+            const answers = Object.fromEntries(
+                new FormData(this).entries()
+            );
+
+            // Do not include a product rating if the customer did not order it.
+            if (answers.coffee === "None / Did Not Order") {
+                delete answers.coffeeRating;
+            }
+
+            if (answers.pastry === "None / Did Not Order") {
+                delete answers.pastryRating;
+            }
+
+            console.log("Customer Feedback:", answers);
+
+            this.hidden = true;
+
+            document.querySelector(".welcome").hidden = true;
+            document.querySelector(".progress-area").hidden = true;
+
+            document.getElementById("successMessage").hidden = false;
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        });
+
+
+        // Clear old ratings when customer chooses None
+        document.querySelectorAll('input[name="coffee"]').forEach(input => {
+
+            input.addEventListener("change", () => {
+
+                if (input.checked && input.value === "None / Did Not Order") {
+
+                    document.querySelectorAll('input[name="coffeeRating"]').forEach(rating => {
+                        rating.checked = false;
+                    });
+
+                }
+
+            });
+
+        });
+
+
+        document.querySelectorAll('input[name="pastry"]').forEach(input => {
+
+            input.addEventListener("change", () => {
+
+                if (input.checked && input.value === "None / Did Not Order") {
+
+                    document.querySelectorAll('input[name="pastryRating"]').forEach(rating => {
+                        rating.checked = false;
+                    });
+
+                }
+
+            });
+
+        });
+
+
+        // Start on first page
+        showPage(0);
+
+    </script>
+
+</body>
+</html>
+
+
